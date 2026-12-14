@@ -158,27 +158,29 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@owf/identity-common@npm:^0.6.0":
-  version: 0.6.2
-  resolution: "@owf/identity-common@npm:0.6.2"
-  checksum: 10c0/1d279f5d088fd94ae3c492043674586bf10bd6344bd5a14a3dca7e2b922b45e09fd9ce88a42523e57c164e7a7c3098f9cac4b2e9f5d47d99766d97f0f7fcddc9
-  languageName: node
-  linkType: hard
-
-"@proof.com/proof-vc-common@npm:^0.7.0":
-  version: 0.7.1
-  resolution: "@proof.com/proof-vc-common@npm:0.7.1"
-  checksum: 10c0/edc6c55c9b07d86f39ff44f25a27123e86c962e2b62b6af6904b811f287956878314c35ce9baf55859b3d5c908543aaba2c73228e285bb3603ef2ba120dfc4fd
-  languageName: node
-  linkType: hard
-
-"@proof.com/x401-agent@npm:^0.1.0":
-  version: 0.1.1
-  resolution: "@proof.com/x401-agent@npm:0.1.1"
+"@owf/identity-common@npm:^0.9.0":
+  version: 0.9.0
+  resolution: "@owf/identity-common@npm:0.9.0"
   dependencies:
-    "@proof.com/proof-vc-common": "npm:^0.7.0"
-    "@proof.com/x401-node": "npm:^0.3.3"
-  checksum: 10c0/b166fbbe6a1433f08c66febc637b38c01ad7bf15840baa2a737656e77c6831b27a81b73d735c0ca5300bf737e53469a0fe62ff9295712a2994de854919ca557b
+    zod: "npm:^4.6.7"
+  checksum: 10c0/e664c7fe9f22e3837ed75e9786c0076a94cd1846f5a70e80b7f6316bd63912b0a9a90629cdf2880629b72afc39d66bb2a8117ee880893b9ec2e0287e112a34fa
+  languageName: node
+  linkType: hard
+
+"@proof.com/proof-vc-common@npm:^0.8.0":
+  version: 0.8.0
+  resolution: "@proof.com/proof-vc-common@npm:0.8.0"
+  checksum: 10c0/82202e7f853fa26b53ba0e37e486dc35f992b485cc0c560a09a61b5e3d738ed63f98a9509ad659609211b4d613a56ed5f13d32ef20053821a08bad3361ba07d7
+  languageName: node
+  linkType: hard
+
+"@proof.com/x401-agent@npm:^0.2.0":
+  version: 0.2.0
+  resolution: "@proof.com/x401-agent@npm:0.2.0"
+  dependencies:
+    "@proof.com/proof-vc-common": "npm:^0.8.0"
+    "@proof.com/x401-node": "npm:^0.4.0"
+  checksum: 10c0/39792ae4c14e862c5772411efd94a71b6f70dbabaad57be2c4e2b668fd84fb6bbfffeb68c6c9a92a1320b321f381a3172debd7b08faea3ffcc63506dc3d6c78e
   languageName: node
   linkType: hard
 
@@ -186,9 +188,9 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@proof.com/x401-cli@workspace:."
   dependencies:
-    "@proof.com/proof-vc-common": "npm:^0.7.0"
-    "@proof.com/x401-agent": "npm:^0.1.0"
-    "@proof.com/x401-node": "npm:^0.3.3"
+    "@proof.com/proof-vc-common": "npm:^0.8.0"
+    "@proof.com/x401-agent": "npm:^0.2.0"
+    "@proof.com/x401-node": "npm:^0.4.0"
     "@types/node": "npm:^24.13.2"
     eslint: "npm:^10.13.0"
     eslint-plugin-unused-imports: "npm:^4.4.1"
@@ -203,12 +205,12 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@proof.com/x401-node@npm:^0.3.3":
-  version: 0.3.4
-  resolution: "@proof.com/x401-node@npm:0.3.4"
+"@proof.com/x401-node@npm:^0.4.0":
+  version: 0.4.0
+  resolution: "@proof.com/x401-node@npm:0.4.0"
   dependencies:
-    "@owf/identity-common": "npm:^0.6.0"
-  checksum: 10c0/e8242a082221c0ac1e5c679ac48bfd71ab143d7959fd618597dfa327661d3b53e4df29220a2803bdf14cea142e95a82d47904f2d363ebf09f4360af8f72d1997
+    "@owf/identity-common": "npm:^0.9.0"
+  checksum: 10c0/25986f6fc714a5f1c7113dc1aac8312e1db4fb8d436dc39573b1613cf2e61f853da2019d5a1ea98d086234e8e3f7e9fba10fa3c5239bdfdee996719638819a36
   languageName: node
   linkType: hard
 
@@ -1160,5 +1162,12 @@ __metadata:
   version: 0.1.0
   resolution: "yocto-queue@npm:0.1.0"
   checksum: 10c0/dceb44c28578b31641e13695d200d34ec4ab3966a5729814d5445b194933c096b7ced71494ce53a0e8820685d1d010df8b2422e5bf2cdea7e469d97ffbea306f
+  languageName: node
+  linkType: hard
+
+"zod@npm:^4.6.7":
+  version: 4.6.7
+  resolution: "zod@npm:4.6.7"
+  checksum: 10c0/4ce2eb14034317b7254e347ca37b5ad591cf8333147030cf05b9b5d31692d45073f7f2747aa50cf8c6b29012194d2b22978cecc89969cf34a0d18e89d0ee7d7b
   languageName: node
   linkType: hard
